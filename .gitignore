@@ -1,23 +1,35 @@
-# Atmel Studio / Visual Studio temporary files
-*.suo
-*.user
-*.userosscache
-*.sln.docstates
+```
+# PlatformIO build artifacts
+.pio/build/
+.pio/libdeps/
+.pio/platforms/
+.pio/packages/
 
-# Build results
-Debug/
-Release/
-bin/
-obj/
+# Compiled files
+*.o
+*.obj
 *.elf
 *.hex
-*.eep
-*.lss
-*.map
+*.bin
+*.out
 
-# Atmel Studio cache
-.vs/
-*.pidb
+# Dependencies
+lib/
+.pioenvs/
+.piolibdeps/
+
+# Logs and temp files
 *.log
 *.tmp
+*.swp
 
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.sconsign*
+```
