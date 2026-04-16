@@ -1,0 +1,23 @@
+# Atmel Studio / Visual Studio temporary files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+Debug/
+Release/
+bin/
+obj/
+*.elf
+*.hex
+*.eep
+*.lss
+*.map
+
+# Atmel Studio cache
+.vs/
+*.pidb
+*.log
+*.tmp
+
